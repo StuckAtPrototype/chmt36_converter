@@ -1,0 +1,170 @@
+{
+  "feeders": {
+    "c_0603_1608metric|10uf": {
+      "stack_id": 1,
+      "feed_width": 4,
+      "pick_x": -0.22,
+      "pick_y": -0.1,
+      "comment": "0603 10uF"
+    },
+    "c_0603_1608metric|47uf": {
+      "stack_id": 4,
+      "feed_width": 4,
+      "pick_x": -0.09,
+      "pick_y": 0.11,
+      "comment": "0603 47uF"
+    },
+    "c_0603_1608metric|1uf": {
+      "stack_id": 2,
+      "feed_width": 4,
+      "pick_x": -0.06,
+      "pick_y": -0.07,
+      "comment": "0603 1uF"
+    },
+    "c_0603_1608metric|0.1uf": {
+      "stack_id": 5,
+      "feed_width": 4,
+      "pick_x": -0.15,
+      "pick_y": -0.17,
+      "comment": "0603 0.1uF"
+    },
+    "d_sod-523|tpd1e10b06": {
+      "stack_id": 17,
+      "feed_width": 4,
+      "pick_x": -0.12,
+      "pick_y": -0.01,
+      "comment": "Diode TPD1E10B06"
+    },
+    "in-pi15_inl|in-pi15tat5r5g5b": {
+      "stack_id": 3,
+      "feed_width": 4,
+      "pick_x": -0.04,
+      "pick_y": 0.03,
+      "comment": "RGB LED IN-PI15TAT5R5G5B"
+    },
+    "gct_usb4105-gf-a|usb4105-gf-a": {
+      "stack_id": 1,
+      "feed_width": 4,
+      "pick_x": -0.22,
+      "pick_y": -0.1,
+      "comment": "0603 10uF"
+    },
+    "sot-23|bss138": {
+      "stack_id": 21,
+      "feed_width": 4,
+      "pick_x": -0.28,
+      "pick_y": -0.48,
+      "comment": "BSS138 NFET"
+    },
+    "r_0603_1608metric|10k": {
+      "stack_id": 13,
+      "feed_width": 4,
+      "pick_x": -0.26,
+      "pick_y": -0.24,
+      "comment": "0603 10K"
+    },
+    "r_0603_1608metric|470": {
+      "stack_id": 7,
+      "feed_width": 4,
+      "pick_x": -0.25,
+      "pick_y": -0.2,
+      "comment": "0603 470"
+    },
+    "r_0603_1608metric|1m": {
+      "stack_id": 10,
+      "feed_width": 4,
+      "pick_x": -0.19,
+      "pick_y": -0.1,
+      "comment": "0603 1M"
+    },
+    "r_0603_1608metric|5k1": {
+      "stack_id": 16,
+      "feed_width": 4,
+      "pick_x": -0.28,
+      "pick_y": -0.25,
+      "comment": "0603 5k1"
+    },
+    "r_0603_1608metric|100k": {
+      "stack_id": 11,
+      "feed_width": 4,
+      "pick_x": -0.16,
+      "pick_y": 0.0,
+      "comment": "0603 100K"
+    },
+    "r_0603_1608metric|22": {
+      "stack_id": 6,
+      "feed_width": 4,
+      "pick_x": -0.22,
+      "pick_y": -0.07,
+      "comment": "0603 27"
+    },
+    "fiducial_0.5mm_mask1.5mm|fiducial_0.5mm_mask1.5mm": {
+      "stack_id": 1,
+      "feed_width": 4,
+      "pick_x": -0.22,
+      "pick_y": -0.1,
+      "comment": "0603 10uF"
+    },
+    "tl1016aaf220qg|tl1016aaf220qg": {
+      "stack_id": 24,
+      "feed_width": 8,
+      "pick_x": 0.03,
+      "pick_y": 0.12,
+      "comment": "TL1016AAF220QG"
+    },
+    "ens161|ens161": {
+      "stack_id": 23,
+      "feed_width": 8,
+      "pick_x": -0.22,
+      "pick_y": -0.07,
+      "comment": "ENS161"
+    },
+    "ap2204|ap2205": {
+      "stack_id": 19,
+      "feed_width": 4,
+      "pick_x": -0.37,
+      "pick_y": -0.01,
+      "comment": "AP2205"
+    },
+    "module_esp32-h2-mini-1-h2|esp32-h2-mini-1": {
+      "stack_id": 1,
+      "feed_width": 4,
+      "pick_x": -0.22,
+      "pick_y": -0.1,
+      "comment": "0603 10uF"
+    },
+    "ens210|ens210": {
+      "stack_id": 9,
+      "feed_width": 4,
+      "pick_x": -0.19,
+      "pick_y": -0.2,
+      "comment": "ENS210"
+    },
+    "vishay_vcnl4040_4x2x1.1|vcnl4040m3oe": {
+      "stack_id": 14,
+      "feed_width": 4,
+      "pick_x": -0.12,
+      "pick_y": -0.01,
+      "comment": ""
+    },
+    "sensirion_scd4x-1ep_10.1x10.1mm_p1.25mm_ep4.8x4.8mm|scd41-d-r2": {
+      "stack_id": 15,
+      "feed_width": 4,
+      "pick_x": -0.06,
+      "pick_y": -0.01,
+      "comment": ""
+    }
+  },
+  "rotation_offsets": {},
+  "defaults": {
+    "origin_x": 32.09,
+    "origin_y": 5.14,
+    "base_rotation": 90.0,
+    "height": 0.5,
+    "speed": 70
+  },
+  "skip_keywords": [
+    "Fiducial",
+    "REF**"
+  ]
+}
